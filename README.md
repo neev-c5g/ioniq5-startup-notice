@@ -78,16 +78,6 @@ PC 검사 결과:
 
 이 검사는 실차 검증을 대신하지 않습니다. 공개 저장소에는 원본 차량 보고서나 개인 USB 배포 기록을 포함하지 않습니다.
 
-## 소스에서 빌드
-
-macOS 또는 Linux에서 Python 3, JDK 17, D8을 포함한 `r8.jar`가 필요합니다.
-
-```sh
-python3 build.py --jdk /path/to/jdk17 --r8 /path/to/r8.jar
-```
-
-검사 후 Android 최소 API 19용 DEX와 설치·제거·소스 ZIP을 만들며, 결과는 저장소의 `dist/`와 `release/`에 저장됩니다. 빌드 과정에서는 차량에 접속하거나 차량 명령을 실행하지 않습니다. 테스트의 Android/OEM 가짜 클래스는 배포용 JAR에 포함하지 않습니다.
-
 ## 출처와 라이선스
 
 blackr의 NEEV KOR 전용 수정본입니다. armandodollia의 [Factory82 원본 패키지](https://github.com/armandodollia/nemesis-package-builds) 4.2를 바탕으로 만들었습니다.

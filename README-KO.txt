@@ -77,11 +77,6 @@ NEEV_260902_STARTUP_NOTICE_v4.3.2_SOURCE.zip: 소스·검사·빌드 스크립�
 evidence.json: 차량 근거, 원본 해시, API와 한계
 SHA256SUMS.txt: 배포 파일 체크섬
 
-재빌드: 저장소에서 python3 build.py --jdk /path/to/jdk17 --r8 /path/to/r8.jar
-도구: JDK 17과 r8.jar (D8, Android 최소 API 19), Python 3, macOS/Linux
-결과는 저장소의 dist/ 및 release/ 폴더에 생성됩니다.
-빌드 스크립트는 PC 검사와 파일 패키징만 실행하며 차량 코드를 실행하지 않습니다.
-
 원본 패키지
 local.hkmc.factory82 4.2
 https://github.com/armandodollia/nemesis-package-builds
